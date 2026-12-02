@@ -4,17 +4,17 @@ Tools and websites, built with care.
 
 **Будуємо інструменти, які забирають рутину і лишають людям час.**
 
-Ми — невелика українська команда. Робимо інструменти й сайти з увагою: те, що люди повторюють руками, перетворюємо на автоматизацію. Віддаємо швидко і залишаємося людьми, з якими легко поговорити про задачу.
+Ми — невелика українська студія. Верстаємо і розробляємо сайти, автоматизуємо бізнес-процеси, збираємо адмін-панелі до вже наявних сайтів і підключаємо оплати, пошту, API та Telegram. Після запуску лишаємося поруч із підтримкою і деплоєм. З нами легко поговорити про задачу.
 
 ## Послуги
 
-- 🖥️ **Верстка та розробка сайтів** — адаптивні й швидкі
-- ⚙️ **Автоматизація бізнес-процесів** — менше ручних кроків щодня
+- 🖥️ **Верстка та розробка сайтів** — під телефон і комп’ютер, без зайвого
+- ⚙️ **Автоматизація бізнес-процесів** — те, що повторюється руками, робить система
 - 🗂️ **Адмін-панелі** до вже наявних сайтів
-- 🔌 **Інтеграції** — оплати, пошта, API
-- 🚀 **Підтримка і деплой** — щоб усе працювало після запуску
+- 🔌 **Інтеграції** — оплати, пошта, API, Telegram
+- 🚀 **Підтримка і деплой** — щоб усе працювало і після запуску
 
-## Наш продукт
+## Продукти
 
 **[Kanban-дошка](https://kanban.burcob.online)** — спокійне місце, де невелика команда бачить усю роботу.
 
@@ -26,6 +26,10 @@ Tools and websites, built with care.
 - Особисті API-токени
 - Зручна верстка на телефоні
 - Тарифи Free і платні, оплата через Monobank
+
+**[Книжковий навігатор](https://viyshla.burcob.online)** — стрічка нових книжок з українських крамниць.
+
+«Вийшла!» збирає те, що за останні 14 днів вийшло з передзамовлення чи анонсу. Далі — передзамовлення, анонси й те, що вже стоїть на полиці. Можна шукати за назвою або автором, поєднувати фільтри і дивитися ціни в крамницях.
 
 ## Стек
 
@@ -54,17 +58,29 @@ Tools and websites, built with care.
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Turbopack](https://img.shields.io/badge/Turbopack-7C3AED?style=flat-square)
 
+## Проєкти
+
+- [nmt.in.ua](https://nmt.in.ua) — онлайн-кабінет для підготовки до НМТ з математики
+- [MaryBra](https://marybra.com.ua) — інтернет-магазин білизни: доставка Новою Поштою, оплата карткою через еквайринг mono, фіскальні чеки Checkbox
+- [Беремо й веземо](https://beremo-vezemo.vercel.app) — лендінг компанії вантажних перевезень
+
 ## Команда
 
 Команда виросла з навчання в GoIT. Тепер ми робимо свої продукти разом — і далі вчимося одне в одного.
 
-- [Антон Кобись (@tony-kobs)](https://github.com/tony-kobs)
-- [Валентин (@groteskzp)](https://github.com/groteskzp)
+- [Антон Кобись (@tony-kobs)](https://github.com/tony-kobs) — менеджер
+- [Valentyn Buryi (@groteskzp)](https://github.com/groteskzp)
+- [Oleksandra Dubrovina (@sasha-dubrovina28)](https://github.com/sasha-dubrovina28) — розробниця
+- [Adam Lekh (@AdamPershyi)](https://github.com/AdamPershyi)
+- [NataliiaS (@nataliyastepano-glitch)](https://github.com/nataliyastepano-glitch)
+- [Romanna Brych (@Romanna-Brych)](https://github.com/Romanna-Brych)
+- [Olena Mazurenko (@s1eepingbeauty)](https://github.com/s1eepingbeauty)
 
 ## Зв’язок
 
-- Сайт — [kanban.burcob.online](https://kanban.burcob.online)
-- Telegram — [t.me/tony_kobs](https://t.me/tony_kobs)
+- Сайт — [burcob.online](https://burcob.online)
+- Telegram менеджера Антона — [t.me/tony_kobs](https://t.me/tony_kobs)
+- Пошта — [admin@burcob.online](mailto:admin@burcob.online)
 
 Напишіть нам — обговоримо ваш проєкт.
 
