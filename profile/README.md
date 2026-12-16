@@ -1,67 +1,72 @@
-# BurCob
+<p align="center">
+  <a href="https://burcob.online">
+    <img src="https://raw.githubusercontent.com/BurCob/burcob.online/5a2ea20e06fa64758bbdf9dbb195d0611a321a18/assets/logo.webp" alt="Орігамі-кобчик — знак студії burcob" width="168">
+  </a>
+</p>
 
-Tools and websites, built with care.
+<p align="center">
+  <strong>сайти, боти й автоматизація</strong>
+</p>
 
-**Будуємо інструменти, які забирають рутину і лишають людям час.**
+<p align="center">
+  Думаєш, вести бізнес складно? Зробимо твій бізнес зручнішим.
+</p>
 
-Ми — невелика українська студія. Верстаємо і розробляємо сайти, автоматизуємо бізнес-процеси, збираємо адмін-панелі до вже наявних сайтів і підключаємо оплати, пошту, API та Telegram. Після запуску лишаємося поруч із підтримкою і деплоєм. З нами легко поговорити про задачу.
+Ми — невелика українська студія. Заявки губляться, таблиць стає дедалі більше, а рутина з’їдає день — тож збираємо під твої процеси сайт, автоматизацію, адмін-панель, інтеграції, ERP і SaaS. Рутина працює сама, а ти займаєшся справою.
+
+<p align="center">
+  <a href="https://burcob.online">burcob.online</a>
+  &nbsp;·&nbsp;
+  <a href="https://t.me/tony_kobs">Telegram</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:admin@burcob.online">admin@burcob.online</a>
+</p>
 
 ## Послуги
 
-- 🖥️ **Верстка та розробка сайтів** — під телефон і комп’ютер, без зайвого
-- ⚙️ **Автоматизація бізнес-процесів** — те, що повторюється руками, робить система
-- 🗂️ **Адмін-панелі** до вже наявних сайтів
-- 🔌 **Інтеграції** — оплати, пошта, API, Telegram
-- 🚀 **Підтримка і деплой** — щоб усе працювало і після запуску
+### [Сайти та верстка](https://burcob.online/services/sites/)
+
+Лендінг, корпоративний сайт або інтернет-магазин: продумана структура, адаптивна верстка, форма заявки й базове SEO. Верстаємо за твоїм макетом або створюємо дизайн з нуля.
+
+### [Автоматизація процесів](https://burcob.online/services/automation/)
+
+Повторювані кроки зводимо в один ланцюжок: форма → таблиця → сповіщення. Заявки більше не губляться між файлами й месенджерами, а рутина виконується сама. Усе працює на твоїх акаунтах, тож дані лишаються під твоїм контролем.
+
+### [Адмін-панелі](https://burcob.online/services/admin/)
+
+Панель керування для твого сайту: товари, заявки й внутрішні дії в одному місці. Налаштовуємо її під твої процеси, щоб оновлювати сайт можна було самостійно.
+
+### [Інтеграції](https://burcob.online/services/integrations/)
+
+З’єднуємо сайт із сервісами, якими ти вже користуєшся. Дані передаються самі, без ручного копіювання.
+
+Оплата — mono, LiqPay, WayForPay. Доставка — Нова Пошта, Укрпошта. Чеки — Checkbox. Дані — CRM і Google Таблиці. Месенджери — Telegram-боти. І ще багато іншого.
+
+### [ERP та внутрішній облік](https://burcob.online/services/erp/)
+
+Внутрішня система під твої процеси: склад, ролі, звіти й зв’язок із сайтом чи таблицями. Замість десятка файлів — одна база.
+
+### [SaaS і веб-сервіси](https://burcob.online/services/saas/)
+
+Веб-сервіс під твою ідею: кабінет користувача, ролі й логіка продукту. Розбиваємо його на етапи, щоб запустити першу версію з головним і розвивати далі.
+
+## Як працюємо
+
+1. **Обговорення.** Розбираємо задачу, підбираємо матеріали й складаємо план з етапами та бюджетом.
+2. **Дизайн.** Продумуємо структуру й інтерфейс, погоджуємо макет із тобою.
+3. **Розробка й запуск.** Верстаємо, програмуємо, тестуємо й запускаємо.
+4. **Супровід.** Після запуску допомагаємо з правками й розвиваємо проєкт.
 
 ## Продукти
 
-**[Kanban-дошка](https://kanban.burcob.online)** — спокійне місце, де невелика команда бачить усю роботу.
+**[Канбан-дошка](https://kanban.burcob.online)** — українська дошка для невеликої команди. Завдання, дошка, календар і список в одному місці, нагадування в Telegram, ролі та запрошення. Є безкоштовний тариф; платна підписка оплачується карткою через monobank у гривнях.
 
-- Робочі простори
-- Вигляди: Дошка, Календар, Список
-- Фільтри
-- Ролі та запрошення
-- Трекер часу — лише якщо його увімкнути в налаштуваннях
-- Особисті API-токени
-- Зручна верстка на телефоні
-- Тарифи Free і платні, оплата через Monobank
-
-**[Книжковий навігатор](https://viyshla.burcob.online)** — стрічка нових книжок з українських крамниць.
-
-«Вийшла!» збирає те, що за останні 14 днів вийшло з передзамовлення чи анонсу. Далі — передзамовлення, анонси й те, що вже стоїть на полиці. Можна шукати за назвою або автором, поєднувати фільтри і дивитися ціни в крамницях.
-
-## Стек
-
-Ось на чому працює [Kanban-дошка](https://kanban.burcob.online).
-
-**Frontend**
-
-![Next.js](https://img.shields.io/badge/Next.js-5B5FEF?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=111111)
-![React Hook Form](https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
-![Lucide](https://img.shields.io/badge/Lucide-334155?style=flat-square&logo=lucide&logoColor=white)
-![Sonner](https://img.shields.io/badge/Sonner-FBBF24?style=flat-square)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111)
-
-**Backend**
-
-![Next.js](https://img.shields.io/badge/Next.js-5B5FEF?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Auth.js](https://img.shields.io/badge/Auth.js-4F46E5?style=flat-square)
-
-**DevOps / інструменти**
-
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Turbopack](https://img.shields.io/badge/Turbopack-7C3AED?style=flat-square)
+**[Вийшла!](https://vyishla.burcob.online)** — стрічка нових книжок з українських книгарень. Шукай за назвою чи автором, дивись новинки, передзамовлення й анонси і звужуй період.
 
 ## Проєкти
 
 - [nmt.in.ua](https://nmt.in.ua) — онлайн-кабінет для підготовки до НМТ з математики
-- [MaryBra](https://marybra.com.ua) — інтернет-магазин білизни: доставка Новою Поштою, оплата карткою через еквайринг mono, фіскальні чеки Checkbox
+- [MaryBra](https://marybra.com.ua) — інтернет-магазин білизни
 - [Беремо й веземо](https://beremo-vezemo.vercel.app) — лендінг компанії вантажних перевезень
 
 ## Команда
@@ -78,10 +83,10 @@ Tools and websites, built with care.
 
 ## Зв’язок
 
+Не знаєш, з чого почати? Розкажи про задачу — запропонуємо рішення.
+
 - Сайт — [burcob.online](https://burcob.online)
 - Telegram менеджера Антона — [t.me/tony_kobs](https://t.me/tony_kobs)
 - Пошта — [admin@burcob.online](mailto:admin@burcob.online)
 
-Напишіть нам — обговоримо ваш проєкт.
-
-Хай рутина працює сама, а у вас лишається час на справу.
+Менше ручної роботи — більше часу на бізнес.
