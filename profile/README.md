@@ -219,7 +219,7 @@
       <a href="https://github.com/tony-kobs"><img src="https://github.com/tony-kobs.png?size=96" width="72" alt="Антон Кобись"><br><strong>Антон Кобись</strong><br><sub>менеджер</sub></a>
     </td>
     <td align="center" valign="top">
-      <a href="https://github.com/groteskzp"><img src="https://github.com/groteskzp.png?size=96" width="72" alt="Valentyn Buryi"><br><strong>Valentyn Buryi</strong></a>
+      <a href="https://github.com/groteskzp"><img src="https://github.com/groteskzp.png?size=96" width="72" alt="Valentyn Buryi"><br><strong>Valentyn Buryi</strong><br><sub>менеджер</sub></a>
     </td>
     <td align="center" valign="top">
       <a href="https://github.com/sasha-dubrovina28"><img src="https://github.com/sasha-dubrovina28.png?size=96" width="72" alt="Oleksandra Dubrovina"><br><strong>Oleksandra Dubrovina</strong><br><sub>розробниця</sub></a>
@@ -230,13 +230,25 @@
   </tr>
   <tr>
     <td align="center" valign="top">
-      <a href="https://github.com/nataliyastepano-glitch"><img src="https://github.com/nataliyastepano-glitch.png?size=96" width="72" alt="NataliiaS"><br><strong>NataliiaS</strong></a>
+      <a href="https://github.com/nataliyastepano-glitch"><img src="https://github.com/nataliyastepano-glitch.png?size=96" width="72" alt="NataliiaS"><br><strong>NataliiaS</strong><br><sub>PM</sub></a>
     </td>
     <td align="center" valign="top">
       <a href="https://github.com/Romanna-Brych"><img src="https://github.com/Romanna-Brych.png?size=96" width="72" alt="Romanna Brych"><br><strong>Romanna Brych</strong></a>
     </td>
     <td align="center" valign="top">
       <a href="https://github.com/s1eepingbeauty"><img src="https://github.com/s1eepingbeauty.png?size=96" width="72" alt="Olena Mazurenko"><br><strong>Olena Mazurenko</strong></a>
+    </td>
+    <td align="center" valign="top">
+      <a href="https://github.com/KiraSpace777"><img src="https://github.com/KiraSpace777.png?size=96" width="72" alt="Анна Крочак"><br><strong>Анна Крочак</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center" valign="top">
+      <a href="https://github.com/Yulia2123"><img src="https://github.com/Yulia2123.png?size=96" width="72" alt="Yuliana Snahustenko"><br><strong>Yuliana Snahustenko</strong></a>
+    </td>
+    <td align="center" valign="top">
+      <a href="https://github.com/Ytaniart"><img src="https://github.com/Ytaniart.png?size=96" width="72" alt="Ytaniart"><br><strong>Ytaniart</strong></a>
     </td>
     <td></td>
   </tr>
